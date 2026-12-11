@@ -4,66 +4,81 @@ title: "About me"
 author_profile: false
 ---
 
-## Senior AI Engineer & Machine Learning Specialist
+## Freelance AI/ML Engineer: Computer Vision, OCR & RAG
 
-I am a Senior AI Engineer with 5+ years of experience building production-grade computer vision and LLM-powered systems for logistics and media companies. I specialize in solving complex document processing challenges and building intelligent systems that work reliably in production environments.
+I am a freelance AI/ML engineer with 5+ years of experience designing, building, and deploying deep learning, computer vision, and LLM-powered systems. Since February 2026 I have been working independently with clients on image retrieval and document extraction problems, bringing the production experience I gained at logistics and media companies.
 
-## Expertise Areas
+I focus on the hard parts that generic tools miss: messy scanned documents, edge cases on unseen data, and retrieval quality that holds up in production.
 
-### 🤖 Computer Vision & OCR Systems
-I build high-precision OCR and computer vision pipelines that go beyond generic solutions. At CyberLogitec, I improved container number recognition accuracy from 91% to 98.1% through custom post-processing and model optimization.
+## Freelance Work
 
-**What I solve:**
-- Document digitization and key-value extraction from PDFs, shipping documents, and invoices
-- Object detection and segmentation with automated dataset optimization
-- Image retrieval systems for enterprise applications
+**Freelance AI/ML Developer** | Independent Projects (Feb 2026 - Present)
 
-**Tech Stack:** PaddleOCR, MMOCR, EasyOCR, YOLO (v5-v11), OpenCV, Docker, Flask/FastAPI, Azure MLOps
+**⌚ Watch Identification (Image Retrieval System)**
+- Architected and deployed an end-to-end image retrieval system for accurate watch identification
+- Trained a metric learning model to produce discriminative embeddings, then retrieved visually similar watches from a reference gallery via exact cosine similarity search
 
-### 🧠 LLM & RAG Development
-I specialize in building RAG (Retrieval-Augmented Generation) systems that actually work in production. While many developers can connect APIs, I focus on the "hard parts": parsing complex documents, preventing hallucinations, and optimizing retrieval accuracy.
+**🏦 Financial Document OCR Extraction**
+- Developed robust models to extract MICR (Magnetic Ink Character Recognition) numbers from bank checks
+- Extracted key-value financial data from French tax documents
+- Ran rigorous accuracy audits and edge-case testing to ensure reliability on unseen data
 
-**What I solve:**
-- Advanced RAG pipelines with hybrid retrieval (keyword + semantic search) and re-ranking
-- Robust document ingestion pipelines for PDF, DOCX, XLSX, and PPTX files
-- Quantitative evaluation and optimization using RAGAs and DeepEval frameworks
+## What I Can Build for You
 
-**Tech Stack:** LangChain, LlamaIndex, GPT-4, Gemini (Vertex AI), Llama 3, Mistral, Chroma, FAISS, Pinecone
+### 🔍 Image Retrieval & Computer Vision
+Visual search and identification systems: give it one image, get a ranked list of matches back.
 
-### 📄 Intelligent Document Processing
-I transform messy, scanned, and rotated PDFs into clean, validated structured data. Whether you have thousands of invoices, bank statements, or shipping manifests, I build automated pipelines that handle the edge cases that break generic OCR tools.
+- Metric learning pipelines (DeiT, TripletMargin loss) with L2-normalized embeddings and cosine similarity search, FAISS-indexable for large galleries
+- Custom object detection and segmentation (YOLO v5-v11, DeepLabV3, U2-Net) with TFLite conversion for mobile
+- Real-time detection and tracking (YOLOv5, ByteTrack)
 
-**What I solve:**
-- Scanned and rotated PDF processing with deskewing and denoising
-- Multi-page table extraction and merging
-- LLM-powered text repair and context inference
-- 100% data validation with Pydantic schemas
+**Tech Stack:** PyTorch, timm, Vision Transformers (DeiT), FAISS, YOLO, OpenCV, TFLite
 
-**Tech Stack:** PaddleOCR, Tesseract, DocTR, PyMuPDF, pdfplumber, Google Document AI, Pydantic, Pandas, Regular Expressions
+### 📄 OCR & Intelligent Document Processing
+I turn messy, scanned, and rotated documents into clean, validated structured data: bank checks, tax forms, invoices, shipping documents.
 
-## Professional Experience
+- Text detection and recognition fine-tuned on your character set (PaddleOCR, MMOCR, Tesseract)
+- Deskew, denoise, and contrast preprocessing for low-quality scans
+- Key-value extraction with LLM structured output and Pydantic validation
+- Low-confidence fields routed to human review instead of failing silently
 
-**Machine Learning Engineer** | CyberLogitec (2021 - Feb 2026)
-- Built LLM & RAG systems including HR-Chatbot, Codebase-Chatbot, and Document Q&A systems
-- Developed document ingestion pipelines supporting enterprise RAG systems
-- Achieved 98.1% accuracy in container number OCR through model optimization
-- Integrated robotics systems with speech-to-text, text-to-speech, and OCR capabilities
+**Tech Stack:** PaddleOCR, MMOCR, Tesseract, DocTR, PyMuPDF, pdfplumber, Docling, OpenCV, GPT-4, Pydantic
 
-**Computer Vision Engineer** | VCCorp (2020-2021)
-- Trained adult content detection models for video moderation systems
-- Improved model performance for production censorship workflows
+### 🧠 LLM & RAG Systems
+RAG systems that actually work in production, with a focus on the retrieval side: parsing, chunking, indexing, and ranking.
+
+- Document ingestion for PDF, DOCX, XLSX, and PPTX
+- Hybrid retrieval (BM25 + dense embeddings) with cross-encoder re-ranking
+- Quantitative evaluation with RAGAs and DeepEval (faithfulness, relevancy, context precision)
+
+**Tech Stack:** LangChain, LlamaIndex, HuggingFace, GPT-4, Gemini, Llama 3, Chroma, FAISS
+
+### ⚙️ Deployment & MLOps
+FastAPI, Docker, Azure ML, MLflow, Airflow, and CI/CD-oriented ML pipelines.
+
+See case studies in my [portfolio](/portfolio/).
+
+## Previous Experience
+
+**Machine Learning Engineer** | CyberLogitec (Sep 2021 - Feb 2026)
+- Built LLM & RAG systems: HR-Chatbot, Codebase-Chatbot, Terminal-Chatbot, and Document Q&A
+- Designed a multi-tenant indexing and retrieval system with duplicate prevention, custom chunking, and hybrid retrieval + reranking
+- Improved container number recognition accuracy from 91% to 98.1% (more data, newer models, better post-processing, ensembling)
+- Built document intelligence pipelines to classify shipping documents and extract key-value pairs
+- Integrated speech-to-text, text-to-speech, and OCR into a robotic system
+
+**Computer Vision Engineer** | VCCorp (Nov 2020 - Sep 2021)
+- Trained an adult content detection model for large-scale video moderation, outperforming the legacy model in precision and recall
 
 **Education**
-- Bachelor of Computer Science, University of Science – VNU-HCMC (2016-2020)
-- GPA: 8.19/10, Honors Program
-- Thesis: Vietnamese Handwritten Text Recognition using Transformer models
+- Bachelor of Computer Science, University of Science – VNU-HCMC (2016-2020), Honors Program, GPA 8.19/10
+- Thesis: Vietnamese Handwritten Text Recognition using Transformer models (10/10)
 
 ## Publications
-"Transformer-Based Model for Vietnamese Handwritten Word Image Recognition" - 2020 7th NAFOSTED Conference on Information and Computer Science (Best paper award, 2nd-author)
+"Transformer-Based Model for Vietnamese Handwritten Word Image Recognition" - 2020 7th NAFOSTED Conference on Information and Computer Science (Best Paper Award, 2nd author). [Paper](https://ieeexplore.ieee.org/document/9335877)
 
 ## Let's Work Together
 
-I'm passionate about solving complex AI challenges and building systems that deliver real business value. Whether you need to automate document processing, build intelligent chatbots, or optimize computer vision pipelines, I can help turn your vision into production-ready solutions.
+I'm available for freelance projects. If you need to identify products from images, pull reliable data out of scanned documents, or build a RAG system your users can trust, send me a short description of the problem and some sample data.
 
-[📧 Contact Me](mailto:doantuan998@gmail.com) | [💼 LinkedIn](https://linkedin.com/in/tuan-doan-cv/) | [💻 GitHub](https://github.com/tuandoan998) 
-
+[💼 LinkedIn](https://linkedin.com/in/tuan-doan-cv/) | [💻 GitHub](https://github.com/tuandoan998)
